@@ -6,7 +6,6 @@ buildscript {
   }
 }
 apply plugin: 'com.android.application'
-apply plugin: 'kotlin-android'
 
 android {
   namespace = "gdx.liftoff"
